@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexlevr | Links</title>
+  <meta name="description" content="Connect with Nexlevr — website, WhatsApp, Instagram, LinkedIn, and GitHub.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Nexlevr | Links">
+  <meta property="og:description" content="Connect with Nexlevr across the web.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%230a0a0a' width='32' height='32' rx='6'/%3E%3Ctext x='16' y='22' font-size='20' font-family='Arial Black,Arial,sans-serif' font-weight='900' fill='%23e11d2e' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --bg-elevated: #141414;
+      --bg-elevated-hover: #1a1a1a;
+      --text: #f5f5f5;
+      --text-muted: #a3a3a3;
+      --accent: #e11d2e;
+      --accent-soft: rgba(225, 29, 46, 0.12);
+      --accent-glow: rgba(225, 29, 46, 0.28);
+      --border: #262626;
+      --border-hover: #3a3a3a;
+      --radius: 14px;
+      --transition: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      font-family: "Outfit", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Ambient background */
+    .page-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 70% 45% at 50% -5%, rgba(225, 29, 46, 0.22), transparent 70%),
+        radial-gradient(ellipse 40% 30% at 85% 20%, rgba(225, 29, 46, 0.08), transparent 70%),
+        linear-gradient(180deg, #0d0d0d 0%, var(--bg) 100%);
+    }
+
+    .page-bg::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(720px, 100vw);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0.7;
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 40px;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Header / Brand */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 40px;
+      width: 100%;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #1c1c1c 0%, #111111 100%);
+      border: 1px solid #2a2a2a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      position: relative;
+      box-shadow:
+        0 0 0 1px rgba(225, 29, 46, 0.15),
+        0 16px 40px rgba(0, 0, 0, 0.45),
+        0 0 60px rgba(225, 29, 46, 0.1);
+    }
+
+    .avatar-mark {
+      font-size: 44px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+      user-select: none;
+    }
+
+    .avatar::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      right: -4px;
+      width: 18px;
+      height: 18px;
+      background: var(--accent);
+      border-radius: 5px;
+      border: 3px solid var(--bg);
+    }
+
+    .wordmark {
+      margin: 0;
+      font-size: clamp(2.25rem, 8vw, 3.5rem);
+      font-weight: 900;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    .wordmark .accent {
+      color: var(--accent);
+    }
+
+    .tagline {
+      margin: 16px 0 0;
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .tagline span {
+      color: var(--accent);
+      margin: 0 0.45em;
+      font-weight: 700;
+    }
+
+    .bio {
+      margin: 20px 0 0;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      color: #c7c7c7;
+      max-width: 420px;
+    }
+
+    /* Links */
+    .links {
+      width: 100%;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .links li {
+      margin: 0;
+      padding: 0;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      min-height: 68px;
+      padding: 16px 20px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      text-decoration: none;
+      transition:
+        background-color var(--transition),
+        border-color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .link-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transform-origin: bottom;
+      transition: transform var(--transition);
+    }
+
+    .link-card:hover {
+      background: var(--bg-elevated-hover);
+      border-color: #444444;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .link-card:hover::before {
+      transform: scaleY(1);
+    }
+
+    .link-card:active {
+      transform: translateY(0);
+    }
+
+    .link-card:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .link-icon {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #1f1f1f;
+      border: 1px solid #2e2e2e;
+      border-radius: 12px;
+      color: var(--text);
+      transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+    }
+
+    .link-icon svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+      fill: currentColor;
+    }
+
+    .link-card:hover .link-icon {
+      background: var(--accent-soft);
+      border-color: rgba(225, 29, 46, 0.35);
+      color: var(--accent);
+    }
+
+    .link-content {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .link-label {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      color: var(--text);
+    }
+
+    .link-meta {
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: #8f8f8f;
+      line-height: 1.35;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-arrow {
+      flex: 0 0 auto;
+      width: 24px;
+      height: 24px;
+      color: #666666;
+      transition: transform var(--transition), color var(--transition);
+      margin-left: 4px;
+    }
+
+    .link-arrow svg {
+      width: 24px;
+      height: 24px;
+      display: block;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .link-card:hover .link-arrow {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
+
+    /* Featured / primary link (website) */
+    .link-card.is-primary {
+      background: linear-gradient(180deg, #1a1213 0%, #151111 100%);
+      border-color: rgba(225, 29, 46, 0.4);
+      box-shadow: 0 0 0 1px rgba(225, 29, 46, 0.08) inset;
+    }
+
+    .link-card.is-primary .link-icon {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .link-card.is-primary:hover {
+      border-color: rgba(225, 29, 46, 0.7);
+      box-shadow:
+        0 0 0 1px rgba(225, 29, 46, 0.12) inset,
+        0 12px 32px rgba(225, 29, 46, 0.12),
+        0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .link-card.is-primary:hover .link-icon {
+      background: #ef2335;
+      border-color: #ef2335;
+      color: #ffffff;
+    }
+
+    .link-card.is-primary .link-meta {
+      color: #b08a8d;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: auto;
+      padding-top: 48px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .footer-rule {
+      width: 48px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin: 0 auto 20px;
+    }
+
+    .footer-brand {
+      margin: 0;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #7a7a7a;
+    }
+
+    .footer-brand strong {
+      color: #d4d4d4;
+      font-weight: 800;
+    }
+
+    .footer-note {
+      margin: 10px 0 0;
+      font-size: 0.8125rem;
+      color: #666666;
+    }
+
+    .footer-note a {
+      color: #9a9a9a;
+      text-decoration: underline;
+      text-decoration-color: #444444;
+      text-underline-offset: 3px;
+      transition: color var(--transition), text-decoration-color var(--transition);
+    }
+
+    .footer-note a:hover {
+      color: var(--text);
+      text-decoration-color: var(--accent);
+    }
+
+    .footer-note a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    /* Utilities */
+    .sr-only {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(1px, 1px, 1px, 1px) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .page {
+        padding: 44px 20px 32px;
+      }
+
+      .profile {
+        margin-bottom: 32px;
+      }
+
+      .avatar {
+        width: 84px;
+        height: 84px;
+        border-radius: 24px;
+        margin-bottom: 20px;
+      }
+
+      .avatar-mark {
+        font-size: 38px;
+      }
+
+      .tagline {
+        font-size: 0.875rem;
+        letter-spacing: 0.18em;
+      }
+
+      .bio {
+        font-size: 1rem;
+      }
+
+      .link-card {
+        padding: 14px 16px;
+        min-height: 64px;
+      }
+
+      .link-meta {
+        font-size: 0.8125rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .page {
+        padding-top: 72px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="profile">
+      <div class="avatar" aria-hidden="true">
+        <span class="avatar-mark">N</span>
+      </div>
+      <p class="tagline">Build<span aria-hidden="true">&bull;</span>Launch<span aria-hidden="true">&bull;</span>Grow</p>
+      <h1 class="wordmark">Nex<span class="accent">levr</span></h1>
+      <p class="bio">Your next-level digital partner. Connect with us across the web.</p>
+    </header>
+
+    <main class="links-wrap" aria-label="Nexlevr links">
+      <ul class="links">
+        <!-- Website (primary) -->
+        <li>
+          <a class="link-card is-primary" href="https://nexlevr.com" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a8.17 8.17 0 0 1 0-4h3.38a16.8 16.8 0 0 0-.14 2c0 .68.05 1.35.14 2H4.26Zm.81 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.07 16Zm2.95-8H5.07a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8ZM12 19.96A14.2 14.2 0 0 1 10.09 16h3.82A14.2 14.2 0 0 1 12 19.96ZM14.34 14H9.66a14.7 14.7 0 0 1-.16-2c0-.68.06-1.35.16-2h4.68c.1.65.16 1.32.16 2 0 .68-.06 1.35-.16 2Zm.26 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56ZM16.36 14c.09-.65.14-1.32.14-2 0-.68-.05-1.35-.14-2h3.38a8.17 8.17 0 0 1 0 4h-3.38Z"/>
+              </svg>
+            </span>
+            <span class="link-content">
+              <span class="link-label">Website</span>
+              <span class="link-meta">nexlevr.com</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+
+        <!-- WhatsApp Channel -->
+        <li>
+          <a class="link-card" href="https://whatsapp.com/channel/0029VbYOUR_CHANNEL_ID" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M12.04 2a9.9 9.9 0 0 0-8.48 15.06L2.4 21.6l4.67-1.14A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.9 12.32l-.2.32.66 2.43-2.5-.61-.31.19A8.1 8.1 0 1 1 12.04 3.8Zm-3.5 3.85c-.22 0-.58.08-.88.41-.3.33-1.16 1.13-1.16 2.76 0 1.63 1.19 3.2 1.35 3.42.17.22 2.3 3.67 5.67 5 2.8 1.1 3.37.88 3.98.83.6-.06 1.96-.8 2.24-1.58.27-.77.27-1.44.19-1.58-.08-.14-.3-.22-.63-.39-.33-.16-1.96-.97-2.27-1.08-.3-.11-.52-.16-.74.17-.22.33-.85 1.08-1.05 1.3-.19.22-.38.25-.71.08-.33-.16-1.4-.52-2.66-1.64-.98-.88-1.65-1.96-1.84-2.29-.19-.33-.02-.5.15-.67.15-.15.33-.38.5-.58.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.58-.08-.16-.74-1.8-1.02-2.46-.27-.65-.54-.56-.74-.56h-.18Z"/>
+              </svg>
+            </span>
+            <span class="link-content">
+              <span class="link-label">WhatsApp Channel</span>
+              <span class="link-meta">Updates, news, and announcements</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+
+        <!-- Instagram -->
+        <li>
+          <a class="link-card" href="https://www.instagram.com/nexlevr" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 1.8A3.7 3.7 0 0 0 3.8 7.5v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7h-9Zm9.65 1.35a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/>
+              </svg>
+            </span>
+            <span class="link-content">
+              <span class="link-label">Instagram</span>
+              <span class="link-meta">@nexlevr</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+
+        <!-- LinkedIn -->
+        <li>
+          <a class="link-card" href="https://www.linkedin.com/company/nexlevr" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M6.5 8.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM5 10h3v9H5v-9Zm5 0h2.88v1.23h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19h-3v-4.13c0-.99-.02-2.26-1.38-2.26-1.38 0-1.6 1.08-1.6 2.19V19h-3v-9Z"/>
+              </svg>
+            </span>
+            <span class="link-content">
+              <span class="link-label">LinkedIn</span>
+              <span class="link-meta">Company updates and insights</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+
+        <!-- GitHub -->
+        <li>
+          <a class="link-card" href="https://github.com/nexlevr" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 7.07c.85 0 1.71.12 2.51.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/>
+              </svg>
+            </span>
+            <span class="link-content">
+              <span class="link-label">GitHub</span>
+              <span class="link-meta">Open source and projects</span>
+            </span>
+            <span class="link-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-rule" aria-hidden="true"></div>
+      <p class="footer-brand"><strong>Nexlevr</strong> &middot; Next level, together</p>
+      <p class="footer-note">&copy; <span id="year"></span> Nexlevr. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year and keep the page static otherwise.
+    (function () {
+      var yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+    })();
+  </script>
+</body>
+</html>
